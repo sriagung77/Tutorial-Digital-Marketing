@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="id" class="h-full">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tutorial Digital Marketing & Kewirausahaan - SMK Kelas XI</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            box-sizing: border-box;
+        }
+        .fade-in {
+            animation: fadeIn 0.5s ease-in;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .slide-in {
+            animation: slideIn 0.3s ease-out;
+        }
+        @keyframes slideIn {
+            from { transform: translateX(-100%); }
+            to { transform: translateX(0); }
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-purple-50 to-blue-50 min-h-full">
+    <div class="container mx-auto px-4 py-8">
+        <!-- Header -->
+        <header class="text-center mb-8 fade-in">
+            <h1 class="text-4xl font-bold text-gray-800 mb-2">📚 Tutorial Digital Marketing</h1>
+            <p class="text-xl text-gray-600 mb-4">Kreativitas, Inovasi & Kewirausahaan - SMK Kelas XI</p>
+            <div class="bg-white rounded-lg shadow-md p-4 inline-block">
+                <p class="text-sm text-gray-700">Materi: <span class="font-semibold text-purple-600">Promosi Produk Barang & Jasa</span></p>
+            </div>
+        </header>
+
+        <!-- Navigation -->
+        <nav class="bg-white rounded-lg shadow-md mb-8 fade-in">
+            <div class="flex flex-wrap justify-center gap-2 p-4">
+                <button onclick="showSection('canva')" class="nav-btn bg-purple-500 text-white px-4 py-2 rounded-lg hover:bg-purple-600 transition-colors">
+                    🎨 Edit Video Canva
+                </button>
+                <button onclick="showSection('capcut')" class="nav-btn bg-blue-500 text-white px-4 py-2 rounded-lg hover:bg-blue-600 transition-colors">
+                    ✂️ Edit Video CapCut
+                </button>
+                <button onclick="showSection('copywriting')" class="nav-btn bg-green-500 text-white px-4 py-2 rounded-lg hover:bg-green-600 transition-colors">
+                    ✍️ Copywriting
+                </button>
+                <button onclick="showSection('tiktok')" class="nav-btn bg-pink-500 text-white px-4 py-2 rounded-lg hover:bg-pink-600 transition-colors">
+                    📱 Promosi TikTok
+                </button>
+                <button onclick="showSection('quiz')" class="nav-btn bg-orange-500 text-white px-4 py-2 rounded-lg hover:bg-orange-600 transition-colors">
+                    📝 Soal Refleksi
+                </button>
+            </div>
+        </nav>
+
+        <!-- Content Sections -->
+        <main class="space-y-8">
+            <!-- Canva Section -->
+            <section id="canva" class="content-section bg-white rounded-lg shadow-lg p-6">
+                <h2 class="text-3xl font-bold text-purple-600 mb-6 flex items-center">
+                    🎨 Tutorial Edit Video di Canva
+                </h2>
+                
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="space-y-4">
+                        <h3 class="text-xl font-semibold text-gray-800">Langkah-langkah:</h3>
+                        <div class="space-y-3">
+                            <div class="bg-purple-50 p-4 rounded-lg border-l-4 border-purple-500">
+                                <h4 class="font-semibold text-purple-700">1. Membuat Proyek Baru</h4>
+                                <p class="text-gray-700">• Buka Canva.com atau aplikasi Canva<br>• Pilih "Video" atau ukuran custom<br>• Pilih template atau mulai dari kosong</p>
+                            </div>
+                            <div class="bg-purple-50 p-4 rounded-lg border-l-4 border-purple-500">
+                                <h4 class="font-semibold text-purple-700">2. Menambah Elemen</h4>
+                                <p class="text-gray-700">• Upload video/foto dari perangkat<br>• Tambahkan teks, musik, dan efek<br>• Gunakan animasi untuk transisi</p>
+                            </div>
+                            <div class="bg-purple-50 p-4 rounded-lg border-l-4 border-purple-500">
+                                <h4 class="font-semibold text-purple-700">3. Editing Lanjutan</h4>
+                                <p class="text-gray-700">• Potong dan atur durasi klip<br>• Sesuaikan warna dan filter<br>• Tambahkan subtitle otomatis</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-gray-50 p-4 rounded-lg">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-4">Tips untuk Promosi Produk:</h3>
+                        <ul class="space-y-2 text-gray-700">
+                            <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Gunakan template yang eye-catching</li>
+                            <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Tambahkan logo brand di video</li>
+                            <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Buat opening yang menarik (3 detik pertama)</li>
+                            <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Gunakan musik yang sesuai target audience</li>
+                            <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Tambahkan call-to-action di akhir video</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- CapCut Section -->
+            <section id="capcut" class="content-section bg-white rounded-lg shadow-lg p-6 hidden">
+                <h2 class="text-3xl font-bold text-blue-600 mb-6 flex items-center">
+                    ✂️ Tutorial Edit Video di CapCut
+                </h2>
+                
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="space-y-4">
+                        <h3 class="text-xl font-semibold text-gray-800">Panduan Lengkap:</h3>
+                        <div class="space-y-3">
+                            <div class="bg-blue-50 p-4 rounded-lg border-l-4 border-blue-500">
+                                <h4 class="font-semibold text-blue-700">1. Import & Arrange</h4>
+                                <p class="text-gray-700">• Buka CapCut dan buat proyek baru<br>• Import video, foto, dan audio<br>• Drag ke timeline sesuai urutan</p>
+                            </div>
+                            <div class="bg-blue-50 p-4 rounded-lg border-l-4 border-blue-500">
+                                <h4 class="font-semibold text-blue-700">2. Cutting & Trimming</h4>
+                                <p class="text-gray-700">• Gunakan tool split untuk memotong<br>• Hapus bagian yang tidak perlu<br>• Atur speed video (slow/fast motion)</p>
+                            </div>
+                            <div class="bg-blue-50 p-4 rounded-lg border-l-4 border-blue-500">
+                                <h4 class="font-semibold text-blue-700">3. Effects & Transitions</h4>
+                                <p class="text-gray-700">• Tambahkan transisi antar klip<br>• Gunakan filter dan color grading<br>• Tambahkan text dan sticker</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-gray-50 p-4 rounded-lg">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-4">Fitur Unggulan CapCut:</h3>
+                        <div class="space-y-3">
+                            <div class="bg-white p-3 rounded border">
+                                <h4 class="font-semibold text-blue-600">Auto Captions</h4>
+                                <p class="text-sm text-gray-600">Subtitle otomatis dengan akurasi tinggi</p>
+                            </div>
+                            <div class="bg-white p-3 rounded border">
+                                <h4 class="font-semibold text-blue-600">Green Screen</h4>
+                                <p class="text-sm text-gray-600">Ganti background dengan mudah</p>
+                            </div>
+                            <div class="bg-white p-3 rounded border">
+                                <h4 class="font-semibold text-blue-600">Trending Effects</h4>
+                                <p class="text-sm text-gray-600">Efek viral yang selalu update</p>
+                            </div>
+                            <div class="bg-white p-3 rounded border">
+                                <h4 class="font-semibold text-blue-600">Music Library</h4>
+                                <p class="text-sm text-gray-600">Ribuan musik bebas copyright</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Copywriting Section -->
+            <section id="copywriting" class="content-section bg-white rounded-lg shadow-lg p-6 hidden">
+                <h2 class="text-3xl font-bold text-green-600 mb-6 flex items-center">
+                    ✍️ Cara Membuat Copywriting yang Efektif
+                </h2>
+                
+                <div class="space-y-6">
+                    <div class="bg-green-50 p-6 rounded-lg">
+                        <h3 class="text-2xl font-semibold text-green-700 mb-4">Formula AIDA</h3>
+                        <div class="grid md:grid-cols-4 gap-4">
+                            <div class="bg-white p-4 rounded-lg text-center">
+                                <div class="text-3xl mb-2">👁️</div>
+                                <h4 class="font-bold text-green-600">Attention</h4>
+                                <p class="text-sm text-gray-600">Tarik perhatian dengan headline menarik</p>
+                            </div>
+                            <div class="bg-white p-4 rounded-lg text-center">
+                                <div class="text-3xl mb-2">🤔</div>
+                                <h4 class="font-bold text-green-600">Interest</h4>
+                                <p class="text-sm text-gray-600">Bangkitkan minat dengan manfaat produk</p>
+                            </div>
+                            <div class="bg-white p-4 rounded-lg text-center">
+                                <div class="text-3xl mb-2">❤️</div>
+                                <h4 class="font-bold text-green-600">Desire</h4>
+                                <p class="text-sm text-gray-600">Ciptakan keinginan dengan emosi</p>
+                            </div>
+                            <div class="bg-white p-4 rounded-lg text-center">
+                                <div class="text-3xl mb-2">🎯</div>
+                                <h4 class="font-bold text-green-600">Action</h4>
+                                <p class="text-sm text-gray-600">Ajak bertindak dengan CTA jelas</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div class="space-y-4">
+                            <h3 class="text-xl font-semibold text-gray-800">Teknik Copywriting:</h3>
+                            <div class="space-y-3">
+                                <div class="bg-yellow-50 p-4 rounded-lg border-l-4 border-yellow-500">
+                                    <h4 class="font-semibold text-yellow-700">1. Headline yang Kuat</h4>
+                                    <p class="text-gray-700">• Gunakan angka dan statistik<br>• Buat rasa penasaran<br>• Sertakan benefit utama</p>
+                                </div>
+                                <div class="bg-yellow-50 p-4 rounded-lg border-l-4 border-yellow-500">
+                                    <h4 class="font-semibold text-yellow-700">2. Storytelling</h4>
+                                    <p class="text-gray-700">• Ceritakan masalah customer<br>• Tunjukkan solusi produk<br>• Berikan testimoni nyata</p>
+                                </div>
+                                <div class="bg-yellow-50 p-4 rounded-lg border-l-4 border-yellow-500">
+                                    <h4 class="font-semibold text-yellow-700">3. Call-to-Action</h4>
+                                    <p class="text-gray-700">• Gunakan kata kerja aktif<br>• Buat sense of urgency<br>• Berikan alasan bertindak sekarang</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="bg-gray-50 p-4 rounded-lg">
+                            <h3 class="text-xl font-semibold text-gray-800 mb-4">Contoh Copywriting:</h3>
+                            <div class="bg-white p-4 rounded-lg border-2 border-dashed border-gray-300">
+                                <h4 class="font-bold text-lg text-gray-800 mb-2">🔥 FLASH SALE 24 JAM!</h4>
+                                <p class="text-gray-700 mb-3">Kamu masih pakai skincare yang bikin jerawat makin parah? 😰</p>
+                                <p class="text-gray-700 mb-3">Serum Vitamin C kami sudah terbukti menghilangkan jerawat dalam 7 hari! ✨</p>
+                                <p class="text-gray-700 mb-3">⭐ 1000+ review bintang 5<br>💝 Gratis ongkir se-Indonesia<br>🎁 Bonus face mask senilai 50rb</p>
+                                <p class="font-bold text-red-600">Hanya tersisa 50 pcs! Order sekarang sebelum kehabisan! 👇</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- TikTok Section -->
+            <section id="tiktok" class="content-section bg-white rounded-lg shadow-lg p-6 hidden">
+                <h2 class="text-3xl font-bold text-pink-600 mb-6 flex items-center">
+                    📱 Strategi Promosi di TikTok
+                </h2>
+                
+                <div class="space-y-6">
+                    <div class="bg-pink-50 p-6 rounded-lg">
+                        <h3 class="text-2xl font-semibold text-pink-700 mb-4">Algoritma TikTok</h3>
+                        <div class="grid md:grid-cols-3 gap-4">
+                            <div class="bg-white p-4 rounded-lg">
+                                <h4 class="font-bold text-pink-600 mb-2">👥 User Interaction</h4>
+                                <p class="text-sm text-gray-600">Like, comment, share, follow</p>
+                            </div>
+                            <div class="bg-white p-4 rounded-lg">
+                                <h4 class="font-bold text-pink-600 mb-2">📹 Video Information</h4>
+                                <p class="text-sm text-gray-600">Caption, sound, hashtag</p>
+                            </div>
+                            <div class="bg-white p-4 rounded-lg">
+                                <h4 class="font-bold text-pink-600 mb-2">⚙️ Device Settings</h4>
+                                <p class="text-sm text-gray-600">Language, location, device</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div class="space-y-4">
+                            <h3 class="text-xl font-semibold text-gray-800">Strategi Konten:</h3>
+                            <div class="space-y-3">
+                                <div class="bg-pink-50 p-4 rounded-lg border-l-4 border-pink-500">
+                                    <h4 class="font-semibold text-pink-700">1. Hook di 3 Detik Pertama</h4>
+                                    <p class="text-gray-700">• Mulai dengan pertanyaan menarik<br>• Gunakan visual yang eye-catching<br>• Buat preview hasil akhir</p>
+                                </div>
+                                <div class="bg-pink-50 p-4 rounded-lg border-l-4 border-pink-500">
+                                    <h4 class="font-semibold text-pink-700">2. Ikuti Trend</h4>
+                                    <p class="text-gray-700">• Gunakan sound yang viral<br>• Ikuti challenge populer<br>• Adaptasi dengan produk Anda</p>
+                                </div>
+                                <div class="bg-pink-50 p-4 rounded-lg border-l-4 border-pink-500">
+                                    <h4 class="font-semibold text-pink-700">3. Konsistensi Posting</h4>
+                                    <p class="text-gray-700">• Post minimal 1x sehari<br>• Tentukan jam prime time<br>• Buat content calendar</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="space-y-4">
+                            <h3 class="text-xl font-semibold text-gray-800">Jenis Konten Promosi:</h3>
+                            <div class="space-y-3">
+                                <div class="bg-white p-4 rounded-lg border border-gray-200">
+                                    <h4 class="font-semibold text-pink-600">🎭 Behind the Scenes</h4>
+                                    <p class="text-sm text-gray-600">Proses pembuatan produk</p>
+                                </div>
+                                <div class="bg-white p-4 rounded-lg border border-gray-200">
+                                    <h4 class="font-semibold text-pink-600">📚 Tutorial/Tips</h4>
+                                    <p class="text-sm text-gray-600">Cara menggunakan produk</p>
+                                </div>
+                                <div class="bg-white p-4 rounded-lg border border-gray-200">
+                                    <h4 class="font-semibold text-pink-600">⭐ Testimoni</h4>
+                                    <p class="text-sm text-gray-600">Review dari customer</p>
+                                </div>
+                                <div class="bg-white p-4 rounded-lg border border-gray-200">
+                                    <h4 class="font-semibold text-pink-600">🎯 Before/After</h4>
+                                    <p class="text-sm text-gray-600">Transformasi hasil produk</p>
+                                </div>
+                                <div class="bg-white p-4 rounded-lg border border-gray-200">
+                                    <h4 class="font-semibold text-pink-600">🎪 Entertainment</h4>
+                                    <p class="text-sm text-gray-600">Konten menghibur + produk</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-gray-50 p-6 rounded-lg">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-4">Tips Hashtag TikTok:</h3>
+                        <div class="grid md:grid-cols-3 gap-4">
+                            <div class="bg-white p-4 rounded-lg">
+                                <h4 class="font-bold text-gray-700">Trending Hashtags</h4>
+                                <p class="text-sm text-gray-600">#fyp #viral #trending</p>
+                            </div>
+                            <div class="bg-white p-4 rounded-lg">
+                                <h4 class="font-bold text-gray-700">Niche Hashtags</h4>
+                                <p class="text-sm text-gray-600">#skincare #fashion #food</p>
+                            </div>
+                            <div class="bg-white p-4 rounded-lg">
+                                <h4 class="font-bold text-gray-700">Brand Hashtags</h4>
+                                <p class="text-sm text-gray-600">#namabrand #produkanda</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Quiz Section -->
+            <section id="quiz" class="content-section bg-white rounded-lg shadow-lg p-6 hidden">
+                <h2 class="text-3xl font-bold text-orange-600 mb-6 flex items-center">
+                    📝 Soal Refleksi - Promosi Produk Barang & Jasa
+                </h2>
+                
+                <div class="space-y-6">
+                    <div class="bg-orange-50 p-4 rounded-lg">
+                        <p class="text-orange-800 font-semibold">Petunjuk: Jawab pertanyaan berikut dengan jujur berdasarkan pemahaman Anda setelah mempelajari materi ini.</p>
+                    </div>
+
+                    <div class="space-y-6" id="quiz-container">
+                        <!-- Questions will be populated by JavaScript -->
+                    </div>
+
+                    <div class="text-center">
+                        <button onclick="submitQuiz()" class="bg-orange-500 text-white px-8 py-3 rounded-lg hover:bg-orange-600 transition-colors font-semibold">
+                            📊 Lihat Hasil Refleksi
+                        </button>
+                    </div>
+
+                    <div id="quiz-result" class="hidden bg-green-50 p-6 rounded-lg border-2 border-green-200">
+                        <h3 class="text-xl font-bold text-green-700 mb-4">🎉 Hasil Refleksi Anda</h3>
+                        <div id="result-content"></div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="text-center mt-12 p-6 bg-white rounded-lg shadow-md">
+            <p class="text-gray-600">© 2024 Tutorial Digital Marketing - SMK Kelas XI</p>
+            <p class="text-sm text-gray-500 mt-2">Materi Kreativitas, Inovasi & Kewirausahaan</p>
+        </footer>
+    </div>
+
+    <script>
+        // Quiz questions
+        const quizQuestions = [
+            {
+                question: "1. Setelah mempelajari tutorial edit video di Canva dan CapCut, platform mana yang menurut Anda lebih cocok untuk bisnis Anda? Jelaskan alasannya!",
+                type: "textarea",
+                placeholder: "Contoh: Saya memilih Canva karena lebih mudah digunakan untuk pemula dan memiliki template bisnis yang profesional..."
+            },
+            {
+                question: "2. Buatlah satu contoh copywriting untuk produk yang ingin Anda jual menggunakan formula AIDA!",
+                type: "textarea",
+                placeholder: "Tulis copywriting Anda di sini menggunakan formula Attention, Interest, Desire, Action..."
+            },
+            {
+                question: "3. Dari strategi promosi TikTok yang dipelajari, strategi mana yang paling menarik untuk Anda terapkan? Mengapa?",
+                type: "textarea",
+                placeholder: "Jelaskan strategi pilihan Anda dan alasan memilihnya..."
+            },
+            {
+                question: "4. Bagaimana Anda akan mengintegrasikan ketiga platform (Canva/CapCut, copywriting, dan TikTok) untuk mempromosikan produk bisnis Anda?",
+                type: "textarea",
+                placeholder: "Jelaskan rencana integrasi ketiga platform untuk strategi promosi yang efektif..."
+            },
+            {
+                question: "5. Apa tantangan terbesar yang Anda bayangkan dalam menerapkan strategi digital marketing ini? Bagaimana cara mengatasinya?",
+                type: "textarea",
+                placeholder: "Identifikasi tantangan dan berikan solusi yang realistis..."
+            },
+            {
+                question: "6. Setelah mempelajari materi ini, bagaimana pandangan Anda tentang pentingnya kreativitas dalam berwirausaha di era digital?",
+                type: "textarea",
+                placeholder: "Refleksikan pentingnya kreativitas dalam konteks kewirausahaan digital..."
+            },
+            {
+                question: "7. Buatlah rencana konten untuk 1 minggu promosi di TikTok untuk produk pilihan Anda!",
+                type: "textarea",
+                placeholder: "Hari 1: Video tutorial penggunaan produk\nHari 2: Behind the scenes produksi\n..."
+            },
+            {
+                question: "8. Bagaimana Anda akan mengukur keberhasilan strategi promosi digital yang telah Anda pelajari?",
+                type: "textarea",
+                placeholder: "Jelaskan metrik dan indikator yang akan Anda gunakan untuk mengukur keberhasilan..."
+            }
+        ];
+
+        // Initialize quiz
+        function initializeQuiz() {
+            const container = document.getElementById('quiz-container');
+            container.innerHTML = '';
+            
+            quizQuestions.forEach((q, index) => {
+                const questionDiv = document.createElement('div');
+                questionDiv.className = 'bg-gray-50 p-6 rounded-lg border border-gray-200';
+                questionDiv.innerHTML = `
+                    <h3 class="text-lg font-semibold text-gray-800 mb-4">${q.question}</h3>
+                    <textarea 
+                        id="answer-${index}" 
+                        class="w-full p-4 border border-gray-300 rounded-lg focus:ring-2 focus:ring-orange-500 focus:border-orange-500 min-h-32 resize-y"
+                        placeholder="${q.placeholder}"
+                    ></textarea>
+                `;
+                container.appendChild(questionDiv);
+            });
+        }
+
+        // Submit quiz
+        function submitQuiz() {
+            const answers = [];
+            let totalAnswered = 0;
+            
+            quizQuestions.forEach((q, index) => {
+                const answer = document.getElementById(`answer-${index}`).value.trim();
+                answers.push(answer);
+                if (answer.length > 0) totalAnswered++;
+            });
+            
+            const resultDiv = document.getElementById('quiz-result');
+            const resultContent = document.getElementById('result-content');
+            
+            let feedback = `
+                <div class="space-y-4">
+                    <div class="bg-white p-4 rounded-lg border">
+                        <h4 class="font-bold text-green-600">📊 Statistik Pengerjaan</h4>
+                        <p>Soal dijawab: ${totalAnswered} dari ${quizQuestions.length} soal</p>
+                        <div class="w-full bg-gray-200 rounded-full h-2 mt-2">
+                            <div class="bg-green-500 h-2 rounded-full" style="width: ${(totalAnswered/quizQuestions.length)*100}%"></div>
+                        </div>
+                    </div>
+            `;
+            
+            if (totalAnswered >= 6) {
+                feedback += `
+                    <div class="bg-green-100 p-4 rounded-lg border border-green-300">
+                        <h4 class="font-bold text-green-700">🎉 Excellent!</h4>
+                        <p class="text-green-700">Anda telah menunjukkan pemahaman yang baik tentang strategi digital marketing dan kewirausahaan. Terus kembangkan kreativitas dan inovasi Anda!</p>
+                    </div>
+                `;
+            } else if (totalAnswered >= 4) {
+                feedback += `
+                    <div class="bg-yellow-100 p-4 rounded-lg border border-yellow-300">
+                        <h4 class="font-bold text-yellow-700">👍 Good Job!</h4>
+                        <p class="text-yellow-700">Pemahaman Anda cukup baik. Coba lengkapi jawaban yang masih kosong untuk refleksi yang lebih mendalam.</p>
+                    </div>
+                `;
+            } else {
+                feedback += `
+                    <div class="bg-red-100 p-4 rounded-lg border border-red-300">
+                        <h4 class="font-bold text-red-700">💪 Keep Learning!</h4>
+                        <p class="text-red-700">Masih banyak ruang untuk berkembang. Pelajari kembali materi dan lengkapi jawaban Anda untuk pemahaman yang lebih baik.</p>
+                    </div>
+                `;
+            }
+            
+            feedback += `
+                    <div class="bg-blue-100 p-4 rounded-lg border border-blue-300">
+                        <h4 class="font-bold text-blue-700">💡 Tips Lanjutan</h4>
+                        <ul class="text-blue-700 text-sm space-y-1 mt-2">
+                            <li>• Praktikkan langsung tutorial yang telah dipelajari</li>
+                            <li>• Buat akun bisnis di platform yang dipilih</li>
+                            <li>• Mulai dengan produk sederhana untuk latihan</li>
+                            <li>• Analisis kompetitor untuk inspirasi</li>
+                            <li>• Konsisten dalam menerapkan strategi</li>
+                        </ul>
+                    </div>
+                </div>
+            `;
+            
+            resultContent.innerHTML = feedback;
+            resultDiv.classList.remove('hidden');
+            resultDiv.scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Navigation functions
+        function showSection(sectionId) {
+            // Hide all sections
+            const sections = document.querySelectorAll('.content-section');
+            sections.forEach(section => {
+                section.classList.add('hidden');
+            });
+            
+            // Show selected section
+            const targetSection = document.getElementById(sectionId);
+            targetSection.classList.remove('hidden');
+            targetSection.classList.add('fade-in');
+            
+            // Update nav buttons
+            const navButtons = document.querySelectorAll('.nav-btn');
+            navButtons.forEach(btn => {
+                btn.classList.remove('ring-2', 'ring-offset-2');
+            });
+            event.target.classList.add('ring-2', 'ring-offset-2');
+            
+            // Initialize quiz if quiz section is selected
+            if (sectionId === 'quiz') {
+                initializeQuiz();
+            }
+            
+            // Scroll to top of section
+            targetSection.scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Initialize page
+        document.addEventListener('DOMContentLoaded', function() {
+            // Show first section by default
+            showSection('canva');
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'998948c191d6f930',t:'MTc2MjE0NTc3Ny4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
